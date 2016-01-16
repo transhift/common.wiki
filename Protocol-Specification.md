@@ -1,0 +1,4 @@
+## Introduction
+This wiki page defines the protocol used between the Transhift client and Puncher server. Because the Go [gob](https://golang.org/pkg/encoding/gob/) package is used to serialize and deserialize Go types, messages will be described as such. These types are declared within the [Transhift Common](https://github.com/transhift/common) repository. Finally, there are two types of Transhift clients upon connection to a peer or server: the source and target, which represent a client that wants to *upload* a file and a client that wants to *download* a file, respectively.
+
+## Target -> Puncher
